@@ -1,3 +1,13 @@
+/*
+* File: App.js
+* Author: Erős István
+* Copyright: 2026, Erős István
+* Group: Szoft II-N
+* Date: 2026-03-11
+* Github: https://github.com/eros12345/
+* Licenc: MIT
+*/
+
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import Header from './components/Header';
