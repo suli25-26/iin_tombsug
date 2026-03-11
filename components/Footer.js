@@ -3,15 +3,19 @@ import { StyleSheet, Text, View } from "react-native"
 
 function Footer() {
     return(
-        <View>
-            <Text>Erős István, II-N, 2026-03-10</Text>
+        <View style={styles.container}>
+            <Text style={styles.text}>Erős István, II-N, 2026-03-10</Text>
         </View>
     )
 }
 
 const styles = StyleSheet.create({
-    container: {},
-    text: {},
+    container: {
+        padding: 10,
+    },
+    text: {
+        fontSize: 24,
+    },
 })
 
 export default Footer
